@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+redis
+chromadb
+pydantic
+pydantic-settings
+python-dotenv
+google-generativeai
+pypdf
+python-docx
+langchain-text-splitters
+sentence-transformers
+rank-bm25

@@ -1,0 +1,70 @@
+# --------
+# Secrets / env
+# --------
+.env
+.env.*
+!.env.example
+
+# --------
+# Python
+# --------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# --------
+# Virtual environments
+# --------
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# --------
+# OS / editor
+# --------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --------
+# Build / packaging
+# --------
+build/
+dist/
+*.egg-info/
+
+# --------
+# Chroma / vector DB / indices (local artifacts)
+# --------
+chroma_db/
+app/chroma_db/
+**/chroma_db/
+chroma.sqlite3
+*.sqlite3
+bm25_index.pkl
+
+# --------
+# Uploaded / generated docs (if you don't want them tracked)
+# (Keep docs/ if you want source documents versioned)
+# --------
+# docs/
+
+# --------
+# Zips / exports
+# --------
+*.zip
+
+# --------
+# Runtime caches (if any)
+# --------
+cache/
